@@ -1,0 +1,72 @@
+.ticker-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  background: rgba(43, 108, 176, 0.08);
+  border: 1px solid rgba(99, 179, 237, 0.15);
+  border-left: 3px solid #63b3ed;
+  padding: 0.85rem 1.5rem;
+  max-width: 1280px;
+  margin: 0 auto 0;
+  overflow: hidden;
+    background-color: rgb(35, 33, 33);
+}
+
+.ticker-label {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  color: #63b3ed;
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  white-space: nowrap;
+  min-width: fit-content;
+}
+
+.ticker-dot {
+  width: 7px;
+  height: 7px;
+  background: #63b3ed;
+  border-radius: 50%;
+  animation: pulse 1.5s ease-in-out infinite;
+}
+
+.ticker-track {
+  flex: 1;
+  overflow: hidden;
+}
+
+.ticker-text {
+  color: #e2e8f0;
+  font-size: 0.9rem;
+  animation: fadeSlide 0.5s ease-in-out;
+  margin: 0;
+}
+
+@keyframes fadeSlide {
+  from { opacity: 0; transform: translateY(8px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.ticker-controls {
+  display: flex;
+  gap: 0.4rem;
+}
+
+.ticker-dot-btn {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  border: none;
+  background: rgba(99, 179, 237, 0.25);
+  cursor: pointer;
+  transition: all 0.3s ease;
+  padding: 0;
+}
+
+.ticker-dot-btn.active {
+  background: #63b3ed;
+  transform: scale(1.3);
+}

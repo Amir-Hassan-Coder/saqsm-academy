@@ -1,0 +1,374 @@
+.team-page { padding-top: 70px; 
+ background-color: rgb(35, 33, 33);
+}
+
+.team-container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+.section-tag {
+  display: inline-block;
+  background: rgba(99, 179, 237, 0.1);
+  border: 1px solid rgba(99, 179, 237, 0.25);
+  color: #63b3ed;
+  font-size: 0.78rem;
+  font-weight: 700;
+  padding: 0.3rem 1rem;
+  border-radius: 20px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  margin-bottom: 1rem;
+}
+
+.section-header {
+  text-align: center;
+  margin-bottom: 3.5rem;
+}
+
+.section-title {
+  font-size: clamp(1.8rem, 3vw, 2.4rem);
+  font-weight: 900;
+  color: #ffffff;
+  margin-bottom: 0.8rem;
+}
+
+.section-subtitle {
+  color: #718096;
+  font-size: 0.95rem;
+  max-width: 500px;
+  margin: 0 auto;
+  line-height: 1.7;
+}
+
+/* ── Hero ── */
+.team-hero {
+  padding: 5rem 2rem 4rem;
+  text-align: center;
+  background: radial-gradient(ellipse at 50% 0%, rgba(43,108,176,0.12) 0%, transparent 70%);
+}
+
+.team-hero-title {
+  font-size: clamp(2.2rem, 5vw, 3.5rem);
+  font-weight: 900;
+  color: #ffffff;
+  margin-bottom: 1rem;
+}
+
+.team-hero-subtitle {
+  font-size: 1.05rem;
+  color: #718096;
+  max-width: 550px;
+  margin: 0 auto;
+  line-height: 1.8;
+}
+
+/* ══════════════════════════════
+   CORE TEAM
+══════════════════════════════ */
+.core-section {
+  padding: 5rem 2rem;
+}
+
+.core-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+}
+
+.core-card {
+  background: rgba(255,255,255,0.02);
+  border: 1px solid rgba(255,255,255,0.07);
+  border-radius: 20px;
+  overflow: hidden;
+  transition: all 0.35s ease;
+}
+
+.core-card:hover {
+  transform: translateY(-8px);
+  border-color: rgba(99,179,237,0.2);
+  box-shadow: 0 25px 60px rgba(0,0,0,0.3);
+}
+
+.card-top {
+  padding: 2.5rem 2rem;
+  display: flex;
+  justify-content: center;
+  position: relative;
+}
+
+.member-avatar {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.6rem;
+  font-weight: 900;
+  color: #ffffff;
+  letter-spacing: 1px;
+  position: relative;
+  z-index: 1;
+}
+
+.avatar-ring {
+  position: absolute;
+  width: 110px;
+  height: 110px;
+  border-radius: 50%;
+  border: 2px solid;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  animation: ringPulse 3s ease-in-out infinite;
+}
+
+@keyframes ringPulse {
+  0%, 100% { transform: translate(-50%, -50%) scale(1); opacity: 0.5; }
+  50%       { transform: translate(-50%, -50%) scale(1.08); opacity: 1; }
+}
+
+.card-body {
+  padding: 0 2rem 2rem;
+  text-align: center;
+}
+
+.member-name {
+  font-size: 1.15rem;
+  font-weight: 800;
+  color: #ffffff;
+  margin-bottom: 0.3rem;
+}
+
+.member-role {
+  display: block;
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  margin-bottom: 0.75rem;
+}
+
+.member-expertise {
+  font-size: 0.85rem;
+  color: #718096;
+  line-height: 1.6;
+  margin-bottom: 1.2rem;
+}
+
+.member-line {
+  height: 2px;
+  width: 35px;
+  border-radius: 2px;
+  margin: 0 auto;
+  transition: width 0.3s ease;
+}
+
+.core-card:hover .member-line {
+  width: 70px;
+}
+
+/* ══════════════════════════════
+   COLLABORATORS
+══════════════════════════════ */
+.collab-section {
+  padding: 5rem 2rem;
+  background: rgba(255,255,255,0.015);
+  border-top: 1px solid rgba(255,255,255,0.05);
+  border-bottom: 1px solid rgba(255,255,255,0.05);
+}
+
+.collab-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.2rem;
+}
+
+.collab-card {
+  display: flex;
+  align-items: center;
+  gap: 1.2rem;
+  background: rgba(255,255,255,0.02);
+  border: 1px solid rgba(255,255,255,0.06);
+  border-radius: 14px;
+  padding: 1.4rem 1.5rem;
+  transition: all 0.3s ease;
+}
+
+.collab-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(99,179,237,0.15);
+  background: rgba(255,255,255,0.04);
+}
+
+.collab-avatar {
+  width: 55px;
+  height: 55px;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1rem;
+  font-weight: 900;
+  color: #ffffff;
+  flex-shrink: 0;
+}
+
+.collab-name {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 0.2rem;
+}
+
+.collab-role {
+  display: block;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 0.3rem;
+}
+
+.collab-uni {
+  font-size: 0.78rem;
+  color: #718096;
+}
+
+/* ══════════════════════════════
+   SCHOLARS
+══════════════════════════════ */
+.scholars-section {
+  padding: 5rem 2rem 6rem;
+}
+
+.scholars-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1rem;
+}
+
+.scholar-card {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  background: rgba(255,255,255,0.02);
+  border: 1px solid rgba(255,255,255,0.05);
+  border-radius: 12px;
+  padding: 1.2rem;
+  transition: all 0.3s ease;
+}
+
+.scholar-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(99,179,237,0.15);
+  background: rgba(255,255,255,0.04);
+}
+
+.scholar-avatar {
+  width: 45px;
+  height: 45px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.85rem;
+  font-weight: 900;
+  color: #ffffff;
+  flex-shrink: 0;
+}
+
+.scholar-name {
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 0.15rem;
+}
+
+.scholar-degree {
+  display: block;
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 0.2rem;
+}
+
+.scholar-uni {
+  font-size: 0.75rem;
+  color: #718096;
+  line-height: 1.4;
+}
+
+/* ── Responsive ── */
+@media (max-width: 1024px) {
+  .scholars-grid { grid-template-columns: repeat(3, 1fr); }
+}
+
+@media (max-width: 768px) {
+  .core-grid { grid-template-columns: 1fr; }
+  .collab-grid { grid-template-columns: 1fr; }
+  .scholars-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 480px) {
+  .scholars-grid { grid-template-columns: 1fr; }
+}
+
+
+/* ── Loading ── */
+.team-loading {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  padding: 4rem 0;
+  color: #4a5568;
+}
+
+.loading-spinner {
+  width: 36px;
+  height: 36px;
+  border: 3px solid rgba(99,179,237,0.15);
+  border-top-color: #63b3ed;
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+/* ── Error Bar ── */
+.team-error-bar {
+  background: rgba(246,173,85,0.08);
+  border-top: 1px solid rgba(246,173,85,0.15);
+  border-bottom: 1px solid rgba(246,173,85,0.15);
+  color: #f6ad55;
+  font-size: 0.85rem;
+  padding: 0.75rem 0;
+  margin-bottom: 1rem;
+}
+
+/* ── New Badge ── */
+.core-card,
+.collab-card,
+.scholar-card {
+  position: relative;
+}
+
+.team-new-badge {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: rgba(99,179,237,0.15);
+  border: 1px solid rgba(99,179,237,0.3);
+  color: #63b3ed;
+  font-size: 0.68rem;
+  font-weight: 700;
+  padding: 0.2rem 0.55rem;
+  border-radius: 20px;
+  z-index: 2;
+}
