@@ -10,7 +10,7 @@ import OurTeam from './pages/OurTeam'
 import News from './pages/News'
 import Contact from './pages/Contact'
 import AdminPanel from './pages/AdminPanel'
-
+import './App.css'
 function App() {
   return (
     <>
@@ -26,6 +26,7 @@ function App() {
         <Route path="/news" element={<News />} />
         <Route path="/contact" element={<Contact />} />
         <Route path="/admin" element={<AdminPanel />} />
+        {/* <Route path="/admin" element={<AdminPanel />} /> */}
       </Routes>
       <Footer />
     </BrowserRouter>

@@ -3,52 +3,13 @@ import './About.css'
 const About = () => {
   return (
     <main className="about-page">
-      <VisionSection />
       <FounderSection />
+      <VisionSection />
       <VirtualLabSection />
     </main>
   )
 }
 
-/* ── Vision ── */
-const VisionSection = () => (
-  <section className="vision-section">
-    <div className="about-container">
-      <div className="section-header">
-        <span className="section-tag">Our Purpose</span>
-        <h2 className="section-title">The Vision</h2>
-      </div>
-      <div className="vision-grid">
-        <div className="vision-text">
-          <p>
-            SAQSM Academy was founded with a singular mission — to make
-            world-class computational materials science education accessible
-            to researchers across Pakistan and beyond.
-          </p>
-          <p>
-            We bridge the gap between theoretical knowledge and practical
-            simulation skills, training the next generation of DFT and MD
-            researchers using industry-standard tools.
-          </p>
-          <div className="vision-values">
-            {['Excellence', 'Innovation', 'Accessibility', 'Collaboration'].map((v) => (
-              <span className="value-chip" key={v}>{v}</span>
-            ))}
-          </div>
-        </div>
-        <div className="vision-card">
-          <div className="vision-icon">🎯</div>
-          <h3>Our Mission</h3>
-          <p>
-            To train 500+ computational researchers by 2027 through
-            structured, hands-on simulation courses using CASTEP,
-            DMol³, and Materials Studio.
-          </p>
-        </div>
-      </div>
-    </div>
-  </section>
-)
 
 /* ── Founder ── */
 const FounderSection = () => (
@@ -98,6 +59,47 @@ const FounderSection = () => (
               💬 WhatsApp
             </a>
           </div>
+        </div>
+      </div>
+    </div>
+  </section>
+)
+
+
+/* ── Vision ── */
+const VisionSection = () => (
+  <section className="vision-section">
+    <div className="about-container">
+      <div className="section-header">
+        <span className="section-tag">Our Purpose</span>
+        <h2 className="section-title">The Vision</h2>
+      </div>
+      <div className="vision-grid">
+        <div className="vision-text">
+          <p>
+            SAQSM Academy was founded with a singular mission — to make
+            world-class computational materials science education accessible
+            to researchers across Pakistan and beyond.
+          </p>
+          <p>
+            We bridge the gap between theoretical knowledge and practical
+            simulation skills, training the next generation of DFT and MD
+            researchers using industry-standard tools.
+          </p>
+          <div className="vision-values">
+            {['Excellence', 'Innovation', 'Accessibility', 'Collaboration'].map((v) => (
+              <span className="value-chip" key={v}>{v}</span>
+            ))}
+          </div>
+        </div>
+        <div className="vision-card">
+          <div className="vision-icon">🎯</div>
+          <h3>Our Mission</h3>
+          <p>
+            To train 500+ computational researchers by 2027 through
+            structured, hands-on simulation courses using CASTEP,
+            DMol³, and Materials Studio.
+          </p>
         </div>
       </div>
     </div>

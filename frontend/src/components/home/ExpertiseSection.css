@@ -39,7 +39,8 @@
 
 .section-subtitle {
   font-size: 1rem;
-  color: #718096;
+  /* color: #718096; */
+  color: white;
   max-width: 500px;
   margin: 0 auto;
   line-height: 1.7;
@@ -102,8 +103,9 @@
 }
 
 .card-desc {
-  font-size: 0.88rem;
-  color: #718096;
+  font-size: 0.98rem;
+  /* color: #718096; */
+  color: white;
   line-height: 1.7;
   margin-bottom: 1.5rem;
 }

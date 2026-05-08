@@ -53,50 +53,7 @@ Built with **React.js**, **Node.js**, **Express**, and **MongoDB**.
 
 ---
 
-## 📁 Project Structure
-saqsm-academy/
-├── client/ # React Frontend
-│ ├── public/
-│ └── src/
-│ ├── components/
-│ │ ├── home/ # Home page components
-│ │ ├── Navbar.jsx
-│ │ └── Footer.jsx
-│ ├── pages/
-│ │ ├── Home.jsx
-│ │ ├── About.jsx
-│ │ ├── Academics.jsx
-│ │ ├── LearningHub.jsx
-│ │ ├── Research.jsx
-│ │ ├── OurTeam.jsx
-│ │ ├── News.jsx
-│ │ ├── Contact.jsx
-│ │ └── AdminPanel.jsx
-│ ├── services/
-│ │ └── api.js # API calls
-│ ├── App.jsx
-│ └── main.jsx
-│
-└── server/ # Node.js Backend
-├── config/
-│ └── db.js # MongoDB connection
-├── controllers/
-│ ├── authController.js
-│ ├── newsController.js
-│ ├── publicationController.js
-│ └── teamController.js
-├── middleware/
-│ └── auth.js # Cookie auth middleware
-├── models/
-│ ├── News.js
-│ ├── Publication.js
-│ └── TeamMember.js
-├── routes/
-│ ├── authRoutes.js
-│ ├── newsRoutes.js
-│ ├── publicationRoutes.js
-│ └── teamRoutes.js
-└── server.js
+
 
 ---
 
@@ -165,7 +122,6 @@ saqsm-academy/
 
 **Amir Hassan**
 - 📧 amirhassan.devv@gmail.com
-
 
 ---
 
