@@ -25,14 +25,16 @@ const HeroSection = () => {
 
         {/* Headline */}
         <h1 className="hero-title">
-          Simulate. Discover.
+          SHAN Academy of Quantum Simulation and Materials
           <span className="hero-title-highlight"> Innovate.</span>
         </h1>
 
         {/* Subheadline */}
         <p className="hero-subtitle">
-          Master DFT & MD Simulations with CASTEP, DMol³ & Materials Studio.
-          Join Pakistan's leading computational research training academy.
+          A  Virtual Laboratory for Simulation-Based Research in Advanced Materials and Interdisciplinary Science
+
+SHAN Academy is a virtual research environment focused on quantum and computational simulation methods applied to materials science and related interdisciplinary fields.
+It provides a structured platform for training, collaboration, and research in modern simulation-driven science.
         </p>
 
         {/* Buttons */}
