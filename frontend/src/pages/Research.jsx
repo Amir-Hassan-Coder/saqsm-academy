@@ -168,7 +168,7 @@ const Research = () => {
         <div className="research-container">
           <div className="section-header">
             <span className="section-tag">Capabilities</span>
-            <h2 className="section-title">Research Portfolio</h2>
+            <h2 className="section-title">Research Portfolio hs</h2>
             <p className="section-subtitle">
               Specialized research capabilities across computational materials science.
             </p>

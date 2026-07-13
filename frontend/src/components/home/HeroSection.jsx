@@ -25,7 +25,7 @@ const HeroSection = () => {
 
         {/* Headline */}
         <h1 className="hero-title">
-          SHAN Academy of Quantum Simulation and Materials
+          Amir SHAN Academy of Quantum Simulation and Materials
           <span className="hero-title-highlight"> Innovate.</span>
         </h1>
 
